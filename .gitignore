@@ -1,0 +1,9 @@
+.DS_Store
+._*
+__pycache__/
+*.pyc
+studio/
+venv/
+*.exr
+*.mp4
+*.wav
